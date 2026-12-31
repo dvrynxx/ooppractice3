@@ -36,15 +36,3 @@ PART 1. COMPARISON TABLE
 | When to use    | Subclass is a special   | The object can't exist  | Objects are connected   |
 |                | version of superclass   | without this part       | but independent         |
 +----------------+-------------------------+-------------------------+-------------------------+
-
-
-PART 2. CODE
-
-src/Person.java, src/Student.java     - inheritance
-src/Processor.java, src/Laptop.java   - composition
-src/Group.java (uses Student)         - aggregation
-src/Main.java                         - runs all three examples
-
-How to run:
-  javac -d out src/*.java
-  java -cp out Main
